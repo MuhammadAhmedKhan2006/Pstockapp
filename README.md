@@ -18,10 +18,13 @@ A real-time stock monitoring system with break-even calculations and alerts.
    pip install -r requirements.txt
    ```
 
-3. Create a `.env` file in the project root with your email credentials:
+3. **Manually create a `.env` file** in the project root with your email credentials and other configurations:
    ```
    EMAIL_USER=your-email@gmail.com
    EMAIL_PASSWORD=your-app-specific-password
+   STREAMLIT_URL=http://localhost:8501
+   ALERT_PHONE_NUMBER=+1234567890
+   PSX_API_KEY=test
    ```
 
    Note: For Gmail, you'll need to use an App Password. Generate one in your Google Account settings.
@@ -30,7 +33,6 @@ A real-time stock monitoring system with break-even calculations and alerts.
 **IMPORTANT:**
 - Before running the application, open the `.env` file and enter your own email and password (or app password).
 - Never share your real credentials with others or include them in shared code.
-- The default `.env` file contains dummy/test values for safe sharing.
 
 ## Running the Application
 

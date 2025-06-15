@@ -29,23 +29,6 @@ pip install websocket-client==1.7.0
 pip install kivy==2.2.1
 
 echo.
-echo Step 3: Creating .env file...
-(
-echo # Email configuration for alerts
-echo EMAIL_USER=your-email@gmail.com
-echo EMAIL_PASSWORD=your-app-specific-password
-echo.
-echo # Streamlit app URL (for mobile app)
-echo STREAMLIT_URL=http://localhost:8501
-echo.
-echo # Phone number for alerts (for mobile app)
-echo ALERT_PHONE_NUMBER=+1234567890
-echo.
-echo # PSX API configuration
-echo PSX_API_KEY=your-psx-api-key
-) > .env
-
-echo.
 echo Step 4: Testing setup...
 python test_setup.py
 
